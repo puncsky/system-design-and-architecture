@@ -31,6 +31,7 @@
 - [AuthN and AuthZ](./en/253-authn-authz-micro-services.md)
 - [AuthZ 2022](./en/277-enterprise-authorization-2022.md)
 - [Design an Always-on Agent](./en/2026-10-21-designing-always-on-agent.md)
+- [Design an AI Security Review Agent](./en/2026-12-29-designing-an-ai-security-review-agent.md)
 
 ## System Design Theories
 

@@ -31,6 +31,7 @@
 - 🆕 [Agent System Layers and Logical Components](2026-10-22-agent-system-layers-and-logical-components.md)
 - 🆕 [LLM Inference Stack](2026-10-24-llm-inference-stack.md)
 - 🆕 [Designing an LLM Architecture](2026-11-01-designing-an-llm-architecture.md)
+- 🆕 [Designing an AI Security Review Agent](2026-12-29-designing-an-ai-security-review-agent.md)
 
 ## 实战案例 System Design in Practice
 
@@ -39,6 +40,7 @@
 | Product                                                                                                                          | Question                                                                                              |
 | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1595029150/web-guiguio/favicon-32x32.png" alt="Agent" width="40" /> | [Designing an Always-on Agent](2026-10-21-designing-always-on-agent.md)                               |
+| <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1595029150/web-guiguio/favicon-32x32.png" alt="Agent" width="40" /> | [Designing an AI Security Review Agent](2026-12-29-designing-an-ai-security-review-agent.md)          |
 | <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1580710354/web-guiguio/tiktok.webp" alt="TikTok" width="40" />      | [Designing a recommendation system](140-designing-a-recommendation-system.md)                         |
 | <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1580708917/web-guiguio/uber.png" alt="Uber" width="40" />           | [Fraud Detection with Semi-supervised Learning](136-fraud-detection-with-semi-supervised-learning.md) |
 
