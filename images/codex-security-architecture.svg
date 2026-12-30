@@ -1,0 +1,67 @@
+<svg width="100%" viewBox="0 0 760 332" role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg">
+<title id="t">Codex Security architecture</title>
+<desc id="d">GitHub commit monitoring, the Codex Security web app and the open-source Security CLI all start the same four-stage pipeline: threat model, scan, validate, patch. A model provider, OpenAI by default, does the reasoning for every stage. Results with ranked findings, evidence and a proposed patch return to whichever entry point started the run: a draft PR to GitHub, findings to the web app, SARIF, JSON or an exit code to the CLI.</desc>
+<defs><marker id="m898781" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#898781" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif;dominant-baseline:central;text-anchor:middle}</style></defs>
+<rect x="0.5" y="0.5" width="759" height="331" rx="12" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1"/>
+<defs><marker id="m185FA5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#185FA5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="26" y="24" width="116" height="58" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="84" y="45" font-size="13" font-weight="500" fill="#2C2C2A">GitHub repo</text>
+<text x="84" y="62" font-size="11" fill="#5F5E5A">commit monitoring</text>
+<rect x="26" y="112" width="116" height="72" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="84" y="132" font-size="13" font-weight="500" fill="#2C2C2A">Web app</text>
+<text x="84" y="149" font-size="11" fill="#5F5E5A">repo scans</text>
+<text x="84" y="164" font-size="11" fill="#5F5E5A">edit threat model</text>
+<rect x="26" y="214" width="116" height="72" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="84" y="234" font-size="13" font-weight="500" fill="#2C2C2A">Security CLI</text>
+<text x="84" y="251" font-size="11" fill="#5F5E5A">open source</text>
+<text x="84" y="266" font-size="11" fill="#5F5E5A">local · hook · CI</text>
+<rect x="202" y="94" width="97" height="108" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="250.5" y="110" font-size="11" fill="#534AB7">1</text>
+<text x="250.5" y="128" font-size="13" font-weight="500" fill="#3C3489">Threat model</text>
+<text x="250.5" y="148" font-size="11" fill="#534AB7">entry points</text>
+<text x="250.5" y="163" font-size="11" fill="#534AB7">trust boundaries</text>
+<text x="250.5" y="178" font-size="11" fill="#534AB7">repo + KB files</text>
+<rect x="313" y="94" width="97" height="108" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="361.5" y="110" font-size="11" fill="#534AB7">2</text>
+<text x="361.5" y="128" font-size="13" font-weight="500" fill="#3C3489">Scan</text>
+<text x="361.5" y="148" font-size="11" fill="#534AB7">code or diff</text>
+<text x="361.5" y="163" font-size="11" fill="#534AB7">vs whole repo</text>
+<text x="361.5" y="178" font-size="11" fill="#534AB7">+ threat model</text>
+<rect x="424" y="94" width="97" height="108" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="472.5" y="110" font-size="11" fill="#534AB7">3</text>
+<text x="472.5" y="128" font-size="13" font-weight="500" fill="#3C3489">Validate</text>
+<text x="472.5" y="148" font-size="11" fill="#534AB7">reproduce (PoC)</text>
+<text x="472.5" y="163" font-size="11" fill="#534AB7">if possible, else</text>
+<text x="472.5" y="178" font-size="11" fill="#534AB7">source trace</text>
+<rect x="535" y="94" width="97" height="108" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="583.5" y="110" font-size="11" fill="#534AB7">4</text>
+<text x="583.5" y="128" font-size="13" font-weight="500" fill="#3C3489">Patch</text>
+<text x="583.5" y="148" font-size="11" fill="#534AB7">proposed fix</text>
+<text x="583.5" y="163" font-size="11" fill="#534AB7">that fits the</text>
+<text x="583.5" y="178" font-size="11" fill="#534AB7">existing code</text>
+<rect x="646" y="94" width="97" height="108" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="694.5" y="128" font-size="13" font-weight="500" fill="#085041">Results</text>
+<text x="694.5" y="148" font-size="11" fill="#0F6E56">ranked findings</text>
+<text x="694.5" y="163" font-size="11" fill="#0F6E56">evidence</text>
+<text x="694.5" y="178" font-size="11" fill="#0F6E56">proposed patch</text>
+<path d="M142 53 L178 53 Q186 53 186 61 L186 124 Q186 132 194 132 L202 132" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<path d="M142 148 L202 148" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<path d="M142 250 L178 250 Q186 250 186 242 L186 172 Q186 164 194 164 L202 164" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<text x="167" y="42" font-size="11" fill="#185FA5">commits</text>
+<text x="163" y="138" font-size="11" fill="#185FA5">scan</text>
+<text x="163" y="240" font-size="11" fill="#185FA5">scan</text>
+<path d="M299 148 L313 148" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<path d="M410 148 L424 148" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<path d="M521 148 L535 148" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<path d="M632 148 L646 148" fill="none" stroke="#185FA5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m185FA5)"/>
+<rect x="202" y="230" width="430" height="34" rx="8" fill="#FFFFFF" stroke="#B4B2AA" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="417" y="247" font-size="12" fill="#5F5E5A">Model provider (OpenAI by default) · reasoning for every stage</text>
+<path d="M250.5 202 L250.5 230" fill="none" stroke="#898781" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M361.5 202 L361.5 230" fill="none" stroke="#898781" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M472.5 202 L472.5 230" fill="none" stroke="#898781" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M583.5 202 L583.5 230" fill="none" stroke="#898781" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M694.5 202 L694.5 302 Q694.5 310 686.5 310 L20 310 Q12 310 12 302 L12 61 Q12 53 18 53 L26 53" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M12 148 L26 148" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M12 250 L26 250" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<text x="400" y="297" font-size="11" fill="#5F5E5A">back to the entry point: draft PR · web findings · SARIF / JSON / CI exit code</text>
+</svg>

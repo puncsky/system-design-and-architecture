@@ -56,6 +56,7 @@ The 2nd Edition covers what changed between 2015 and today: mobile ate the world
 - 🆕 [Agent System Layers and Logical Components](./en/2026-10-22-agent-system-layers-and-logical-components.md)
 - 🆕 [LLM Inference Stack](./en/2026-10-24-llm-inference-stack.md)
 - 🆕 [Designing an LLM Architecture](./en/2026-11-01-designing-an-llm-architecture.md)
+- 🆕 [Designing an AI Security Review Agent](./en/2026-12-29-designing-an-ai-security-review-agent.md)
 
 Also coming in the 2nd Edition: more companies and products, existing chapters rewritten for current trends, more diagrams with step-by-step guides, a PDF edition, and less repetition so that each design teaches its own abstraction.
 
@@ -68,6 +69,7 @@ Also coming in the 2nd Edition: more companies and products, existing chapters r
 | Product                                                                                                                          | Question                                                                                                   |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1595029150/web-guiguio/favicon-32x32.png" alt="Agent" width="40" /> | [Designing an Always-on Agent](./en/2026-10-21-designing-always-on-agent.md)                               |
+| <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1595029150/web-guiguio/favicon-32x32.png" alt="Agent" width="40" /> | [Designing an AI Security Review Agent](./en/2026-12-29-designing-an-ai-security-review-agent.md)          |
 | <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1580710354/web-guiguio/tiktok.webp" alt="TikTok" width="40" />      | [Designing a recommendation system](./en/140-designing-a-recommendation-system.md)                         |
 | <img src="https://res.cloudinary.com/dohtidfqh/image/upload/v1580708917/web-guiguio/uber.png" alt="Uber" width="40" />           | [Fraud Detection with Semi-supervised Learning](./en/136-fraud-detection-with-semi-supervised-learning.md) |
 

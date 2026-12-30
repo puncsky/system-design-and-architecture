@@ -1,0 +1,41 @@
+<svg width="100%" viewBox="0 0 760 290" role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg">
+<title id="t">一条安全发现的生命周期</title>
+<desc id="d">候选进入验证，结果是三种状态之一：引用反证后被驳回、被上报、或因证据缺口而搁置。搁置的候选在出现新证据后回到验证。被上报的发现会得到补丁草稿，只有修复在确切的提交上通过核验后才算已解决；如果仍有漏洞或无法下结论，就保持上报状态。后续扫描中没有出现的发现只是“未观察到”，不代表已解决。</desc>
+<defs><marker id="m898781" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#898781" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif;dominant-baseline:central;text-anchor:middle}</style></defs>
+<rect x="0.5" y="0.5" width="759" height="289" rx="12" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1"/>
+<rect x="16" y="122" width="112" height="54" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="72" y="141" font-size="13" font-weight="500" fill="#2C2C2A">候选</text>
+<text x="72" y="158" font-size="11" fill="#5F5E5A">来自发现阶段</text>
+<rect x="162" y="122" width="122" height="54" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="223" y="141" font-size="13" font-weight="500" fill="#3C3489">验证</text>
+<text x="223" y="158" font-size="11" fill="#534AB7">每个根因一次</text>
+<rect x="328" y="24" width="142" height="54" rx="8" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+<text x="399" y="43" font-size="13" font-weight="500" fill="#712B13">驳回</text>
+<text x="399" y="60" font-size="11" fill="#993C1D">引用反证</text>
+<rect x="328" y="122" width="142" height="54" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+<text x="399" y="141" font-size="13" font-weight="500" fill="#633806">上报</text>
+<text x="399" y="158" font-size="11" fill="#854F0B">严重度 + 置信度</text>
+<rect x="328" y="220" width="142" height="54" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="399" y="239" font-size="13" font-weight="500" fill="#2C2C2A">搁置</text>
+<text x="399" y="256" font-size="11" fill="#5F5E5A">证据缺口，保持可见</text>
+<rect x="506" y="122" width="102" height="54" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+<text x="557" y="141" font-size="13" font-weight="500" fill="#0C447C">补丁草稿</text>
+<text x="557" y="158" font-size="11" fill="#185FA5">人工审查</text>
+<rect x="628" y="122" width="120" height="54" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="688" y="141" font-size="13" font-weight="500" fill="#085041">已解决</text>
+<text x="688" y="158" font-size="11" fill="#0F6E56">在确切提交上核验</text>
+<rect x="520" y="220" width="228" height="54" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="634" y="239" font-size="13" font-weight="500" fill="#2C2C2A">未观察到</text>
+<text x="634" y="256" font-size="11" fill="#5F5E5A">后续扫描中没出现，仍未关闭</text>
+<path d="M128 149 L162 149" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M284 149 L328 149" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M470 149 L506 149" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M608 149 L628 149" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M223 122 L223 59 Q223 51 231 51 L328 51" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M250 176 L250 230 Q250 238 258 238 L328 238" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#m898781)"/>
+<path d="M328 260 L204 260 Q196 260 196 252 L196 176" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#m898781)"/>
+<text x="190" y="222" font-size="11" style="text-anchor:end" fill="#5F5E5A">新证据</text>
+<path d="M557 122 L557 108 Q557 100 549 100 L426 100 Q418 100 418 108 L418 122" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#m898781)"/>
+<text x="490" y="88" font-size="11" style="text-anchor:start" fill="#5F5E5A">仍有漏洞或无法下结论</text>
+<path d="M450 176 L450 190 Q450 198 458 198 L626 198 Q634 198 634 206 L634 220" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#m898781)"/>
+</svg>
