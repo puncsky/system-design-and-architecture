@@ -17,7 +17,7 @@ references:
   - https://semgrep.dev/blog/2026/idor-detection-benchmark-semgrep-multimodal
 ---
 
-Coding agents write code faster than a security team can read it. A _security review agent_ reads that code, looks for vulnerabilities an attacker could use, tries to prove each one, and proposes a fix.
+Coding agents write code faster than a security team can read it. A security review agent reads that code, looks for vulnerabilities an attacker could use, tries to prove each one, and proposes a fix.
 
 This chapter uses OpenAI's Codex Security as the worked example. Its command line tool is open source (Apache 2.0), so the design can be checked against real prompts and code instead of marketing pages. Details below come from OpenAI's documentation and from version 0.17.0 of the repository, read on 29 December 2026. The product changes quickly, so treat the numbers as a snapshot. Where the chapter recommends something OpenAI does not document, it says so.
 
