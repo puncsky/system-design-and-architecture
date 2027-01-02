@@ -1,6 +1,6 @@
 <svg width="100%" viewBox="0 0 760 290" role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg">
 <title id="t">Lifecycle of a security finding</title>
-<desc id="d">A candidate goes to validation, which ends in one of three states: rejected with cited counterevidence, reported, or deferred with an open proof gap. A deferred candidate returns to validation when new evidence arrives. A reported finding gets a draft patch, and becomes resolved only after the fix is verified at an exact commit. If the fix is still vulnerable or inconclusive, it stays reported. A finding that is missing from a later scan is not observed, which does not mean resolved.</desc>
+<desc id="d">A candidate goes to validation, which ends in one of three states: rejected with cited counterevidence, reported, or deferred with an open proof gap. A deferred candidate returns to validation when new evidence arrives. A reported finding gets a draft patch, and becomes resolved only when someone closes it as already fixed. If the fix is still vulnerable or inconclusive, it stays reported. A finding that is missing from a later scan is not observed, which does not mean resolved.</desc>
 <defs><marker id="m898781" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#898781" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif;dominant-baseline:central;text-anchor:middle}</style></defs>
 <rect x="0.5" y="0.5" width="759" height="289" rx="12" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1"/>
 <rect x="16" y="122" width="112" height="54" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
@@ -23,7 +23,7 @@
 <text x="557" y="158" font-size="11" fill="#185FA5">human reviews</text>
 <rect x="628" y="122" width="120" height="54" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
 <text x="688" y="141" font-size="13" font-weight="500" fill="#085041">Resolved</text>
-<text x="688" y="158" font-size="11" fill="#0F6E56">verified at a commit</text>
+<text x="688" y="158" font-size="11" fill="#0F6E56">closed as fixed</text>
 <rect x="520" y="220" width="228" height="54" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
 <text x="634" y="239" font-size="13" font-weight="500" fill="#2C2C2A">Not observed</text>
 <text x="634" y="256" font-size="11" fill="#5F5E5A">absent from a later scan; still open</text>
